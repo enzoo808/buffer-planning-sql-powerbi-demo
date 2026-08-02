@@ -1,0 +1,9 @@
+line_name,period,durus_olay_sayisi,toplam_durus_dakika,ortalama_durus_dakika
+MD Hatti,manual,63,3501.7,55.6
+MD Hatti,optimized,4,48.9,12.2
+OTD Hatti,manual,60,3227.1,53.8
+OTD Hatti,optimized,7,96.5,13.8
+Son Montaj Hatti,manual,71,3963.9,55.8
+Son Montaj Hatti,optimized,4,62.6,15.6
+TA Hatti,manual,65,3700.3,56.9
+TA Hatti,optimized,8,121.9,15.2
