@@ -14,7 +14,7 @@ A small end-to-end analytics project demonstrating SQL querying and Power BI das
 ├── line_stoppage_summary.csv             # Query 3 export, used in Power BI
 ├── planning_duration_comparison.csv      # Query 5 export, used in Power BI
 ├── monthly_stoppage_by_line.csv          # Query 7 export
-└── screenshots/                          # SQL query results + Power BI dashboard
+└── sorgu1–7_*.png, powerbi_*.png         # SQL query results + Power BI dashboard (repo root)
 ```
 
 ## Dataset
@@ -38,7 +38,7 @@ Four related tables simulate one year of production data (Aug 2025 – Jul 2026)
 | 6 | % improvement calculation | `WITH` (CTE), correlated subqueries | ~77% reduction in average buffer gap |
 | 7 | Monthly stoppage count by line | `JOIN`, `GROUP BY` | Time series feed for Power BI |
 
-See `screenshots/` for the executed results of each query in DB Browser for SQLite.
+See the `sorgu1`–`sorgu7` PNG files in this repository for the executed results of each query in DB Browser for SQLite.
 
 ## Power BI Dashboard
 
@@ -48,7 +48,7 @@ Three visuals built from the query exports:
 2. **Stoppage Duration by Line (clustered column chart)** — total stoppage minutes per line, manual vs. optimized
 3. **Planning Duration Comparison (table)** — average/min/max planning session duration by method
 
-![Power BI Dashboard](screenshots/powerbi_dashboard_final.png)
+![Power BI Dashboard](powerbi_dashboard_final.png)
 
 ## Tools Used
 
